@@ -1,6 +1,6 @@
-# Striver A2Z DSA Sheet — Progress Tracker
+# Striver A2Z DSA Sheet - Progress Tracker
 
-My journey solving the [Striver A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course-sheet-2-0/) — code, notes, and daily logs.
+My journey solving the [Striver A2Z DSA Sheet](https://takeuforward.org/dsa/strivers-a2z-sheet-learn-dsa-a-to-z) - code, notes, and daily logs.
 
 📅 Daily learning log: [daily-log.md](./daily-log.md)
 
